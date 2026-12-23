@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="AoE Performance Lab, by Kepawer Labs">
+<rect width="1200" height="180" rx="10" fill="#0f1012"/><rect x="8" y="8" width="1184" height="164" rx="6" fill="none" stroke="#66563a"/>
+<g transform="translate(56 42) scale(2)"><path d="M24 2.5 42.5 8.5v14.500c0 11.500-7.800 19-18.500 22.500C13.300 41.500 5.500 34 5.500 23V8.500z" fill="none" stroke="#d4af65" stroke-width="2.4" stroke-linejoin="round"/><path d="M24 7 38.500 11.500v11c0 8.800-6 14.800-14.500 18C15.500 37.300 9.500 31.300 9.500 22.500v-11z" fill="none" stroke="#ece4d2" stroke-width="1" opacity=".45"/><path d="M14 34v-5h6v5zM21 34V23h6v11zM28 34V15h6v19z" fill="#d4af65"/><path d="M28 15v-3h2v1.500h2V12h2v3zM21 23v-2.500h2V22h2v-1.500h2V23z" fill="#d4af65"/><path d="M22.600 34v-4a1.400 1.400 0 0 1 2.800 0v4z" fill="#0f1012"/><path d="M12 37h24" stroke="#ece4d2" stroke-width="2.2" stroke-linecap="round"/></g>
+<text x="184" y="92" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#edece8">AoE Performance Lab</text>
+<text x="186" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#aaa9a3">Helping players become better players.</text>
+<text x="1160" y="152" text-anchor="end" font-family="Georgia, serif" font-size="17" letter-spacing="3" fill="#d4af65">KEPAWER LABS</text>
+</svg>
